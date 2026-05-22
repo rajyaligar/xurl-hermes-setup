@@ -1,6 +1,6 @@
 # xurl Hermes Setup Skill
 
-Set up X/Twitter API access for Hermes Agent using the official [`xurl`](https://github.com/xdevplatform/xurl) CLI.
+Set up X API access for Hermes Agent using the official [`xurl`](https://github.com/xdevplatform/xurl) CLI.
 
 This repo contains a reusable Hermes Agent skill that walks an agent through installing `xurl`, configuring OAuth2, troubleshooting WSL/Windows/Termius issues, and verifying access safely — without exposing secrets.
 

@@ -1,13 +1,13 @@
 ---
 name: xurl-hermes-setup
-description: Use when a user wants to install, authenticate, troubleshoot, or operate X/Twitter through the official xurl CLI from Hermes Agent or another terminal-capable AI agent. Walks users through safe setup without exposing secrets.
+description: Use when a user wants to install, authenticate, troubleshoot, or operate X through the official xurl CLI from Hermes Agent or another terminal-capable AI agent. Walks users through safe setup without exposing secrets.
 version: 1.0.0
 author: Raj Yaligar + Hermes Agent
 license: MIT
 platforms: [linux, macos, windows, wsl]
 metadata:
   hermes:
-    tags: [xurl, twitter, x, hermes-agent, oauth2, social-media, setup]
+    tags: [xurl, x, hermes-agent, oauth2, social-media, setup]
     related_skills: [xurl, hermes-agent]
 ---
 
@@ -15,7 +15,7 @@ metadata:
 
 ## Overview
 
-This skill helps an AI agent set up the official X/Twitter API CLI, `xurl`, so Hermes Agent or another terminal-capable agent can safely operate X workflows for a user.
+This skill helps an AI agent set up the official X API CLI, `xurl`, so Hermes Agent or another terminal-capable agent can safely operate X workflows for a user.
 
 The goal is to let the agent help with:
 
@@ -36,13 +36,13 @@ The agent must never handle or expose secrets. The user enters Client ID and Cli
 Use this skill when the user says things like:
 
 - "Set up xurl for me"
-- "Connect X/Twitter to Hermes"
+- "Connect X to Hermes"
 - "I want my agent to post to X"
 - "Install xurl"
 - "xurl command not found"
 - "xurl auth status says oauth2 none"
 - "I am using Termius/iPhone to set this up"
-- "Can my Hermes agent use X/Twitter?"
+- "Can my Hermes agent use X?"
 
 Do not use this skill for generic social media strategy unless setup, troubleshooting, or xurl operation is involved.
 
