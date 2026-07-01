@@ -58,6 +58,10 @@ Do **not** paste any of these into an AI chat:
 
 The skill is designed so the agent can guide setup while the human enters secrets directly in their own terminal.
 
+## Hermes Tweet plugin path
+
+After xurl is configured, use [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet) when the workflow should run as a packaged Hermes Agent plugin instead of a terminal setup skill. Hermes Tweet covers X/Twitter exploration, profile and timeline reads, and explicitly gated tweet or follow actions with its own environment checks.
+
 ## Why xurl?
 
 `xurl` is the official X Developer Platform CLI. It supports shortcut commands like:
